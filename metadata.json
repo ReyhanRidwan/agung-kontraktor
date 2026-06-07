@@ -1,0 +1,6 @@
+{
+  "name": "Agung Kontraktor",
+  "description": "Aplikasi Web Jasa Konstruksi, Bangun Baru, dan Renovasi Rumah oleh Agung Kontraktor Tangerang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

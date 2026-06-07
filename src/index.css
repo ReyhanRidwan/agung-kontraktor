@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "Space Grotesk", SFMono-Regular, monospace;
+}
+
+/* Custom modern scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b; /* Zinc-950 */
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a; /* Zinc-800 */
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #dc2626; /* Red-600 */
+}
+
+/* Base body reset to prevent scroll-over bounce */
+body {
+  background-color: #09090b;
+  overflow-x: hidden;
+}
